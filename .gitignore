@@ -1,0 +1,5 @@
+# Create the file and add .venv to it
+echo ".venv/" >> .gitignore
+
+# Also add the common Python cache folder
+echo "__pycache__/" >> .gitignore
